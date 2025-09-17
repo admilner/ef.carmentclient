@@ -1,0 +1,9 @@
+[project]
+name = "ef-carmentclient"
+version = "0.1.0"
+description = "Client to access files from the carment cloud files server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+]
